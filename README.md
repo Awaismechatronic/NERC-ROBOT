@@ -85,6 +85,6 @@ Built by a team of five as part of the National Engineering Robotics Contest (NE
 </p>
 
 <p align="center">
-  <img src="images/pose 2.jpeg" width="400"><br>
+  <img src="images/pose 3.jpeg" width="400"><br>
   <em>Rear-angle view — solenoid and stepper motor assembly</em>
 </p>
