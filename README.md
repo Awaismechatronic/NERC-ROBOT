@@ -75,7 +75,7 @@ Built by a team of five as part of the National Engineering Robotics Contest (NE
 ## 📸 Gallery
 
 <p align="center">
-  <img src="images/pose 1.jpeg." width="400"><br>
+ <img src="images/pose 1.jpeg" width="400"><br>
   <em>Side view — showing domino-holding mechanism and drivetrain</em>
 </p>
 
